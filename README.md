@@ -34,12 +34,12 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=N3ALS0NNNNNNNNNNNNN&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=N3ALS0NNNNNNNNNNNNN&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=erreuu&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=erreuu&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=N3ALS0NNNNNNNNNNNNN&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=erreuu&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
@@ -48,7 +48,7 @@
 
 | Project | Description |
 |---|---|
-| [website-informatif](https://github.com/N3ALS0NNNNNNNNNNNNN/website-informatif) | Informational website project |
+| [website-informatif](https://github.com/erreuu/website-informatif) | Informational website project |
 
 >
 
