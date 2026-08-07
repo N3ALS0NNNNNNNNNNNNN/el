@@ -50,7 +50,7 @@
 |---|---|
 | [website-informatif](https://github.com/N3ALS0NNNNNNNNNNNNN/website-informatif) | Informational website project |
 
-> *(Ganti/tambahkan project Data/AI kamu di sini setelah ada)*
+>
 
 ---
 
